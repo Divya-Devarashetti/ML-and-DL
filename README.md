@@ -119,4 +119,4 @@ python machine_learning_project.py
 ## Author
 
 Divya Devarashetti  
-github link: https://github.com/Divya-Devarashetti
+github: https://github.com/Divya-Devarashetti
