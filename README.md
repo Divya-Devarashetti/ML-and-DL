@@ -118,4 +118,4 @@ python machine_learning_project.py
 
 ## Author
 
-Add your name and GitHub profile link here.
+Divya Devarashetti my github link is https://github.com/Divya-Devarashetti
